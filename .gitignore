@@ -1,0 +1,11 @@
+# Node.js
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Python backend (if any)
+__pycache__/
+*.pyc
+.env
+backend/venv/
